@@ -28,4 +28,4 @@ Ready to optimize your memory? Head over to the [Releases](../../releases) page 
 1. Go to **[Releases](../../releases)**.
 2. Download the latest installer or portable archive.
 3. Use your 7-day trial key provided above to activate full functionality upon first launch.
-                                                                    
+                                                                     
